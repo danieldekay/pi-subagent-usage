@@ -1,0 +1,44 @@
+/* The usage strip above a subagent's transcript: one quiet line, the transcript's column's inset. */
+
+.strip {
+	align-items: baseline;
+	display: flex;
+	flex-wrap: wrap;
+	font-size: 0.8125rem;
+	gap: 12px;
+	opacity: 0.85;
+	padding: 8px 32px 0;
+}
+
+.model {
+	font-weight: 500;
+}
+
+.figures {
+	display: inline-flex;
+	gap: 12px;
+	font-variant-numeric: tabular-nums;
+	opacity: 0.9;
+}
+
+.tokens {
+	display: inline-flex;
+	font-variant-numeric: tabular-nums;
+	gap: 8px;
+	opacity: 0.8;
+}
+
+.card {
+	flex: 1 1 auto;
+	margin-block: 2px;
+	max-inline-size: none;
+	min-inline-size: 0;
+}
+
+.cardUsage {
+	display: inline-flex;
+	font-variant-numeric: tabular-nums;
+	gap: 8px;
+	margin-inline-start: 8px;
+	opacity: 0.8;
+}

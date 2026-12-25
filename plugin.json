@@ -1,0 +1,7 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "dk.subagent-usage",
+	"version": "0.0.1",
+	"title": "Subagent usage",
+	"description": "Shows each subagent's model, input/output tokens and cost in its tab of a session's area, next to its transcript."
+}
