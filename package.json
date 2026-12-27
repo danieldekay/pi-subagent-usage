@@ -1,12 +1,21 @@
 {
 	"name": "@danieldekay/pi-subagent-usage",
-	"version": "0.0.1",
-	"description": "Pi Roam plugin: subagent usage — model, tokens in/out and cost on the spawn card, composer footer and session header.",
+	"version": "0.0.2",
+	"description": "Pi Roam plugin: shows what each subagent spends — model, tokens in/out and cost — on the spawn card in the main transcript, in the composer footer and on a session header item.",
 	"keywords": [
-		"pi-roam-plugin"
+		"pi-roam",
+		"pi-roam-plugin",
+		"subagents",
+		"tokens",
+		"cost",
+		"usage",
+		"llm"
 	],
 	"license": "MIT",
-	"repository": "github:danieldekay/pi-subagent-usage",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/danieldekay/pi-subagent-usage.git"
+	},
 	"type": "module",
 	"exports": {
 		"./contract": "./contract.ts"
@@ -46,6 +55,16 @@
 		"messages.ts",
 		"usage.module.css",
 		"README.md",
-		"CHANGELOG.md"
-	]
+		"CHANGELOG.md",
+		"LICENSE",
+		"docs/"
+	],
+	"bugs": {
+		"url": "https://github.com/danieldekay/pi-subagent-usage/issues"
+	},
+	"homepage": "https://github.com/danieldekay/pi-subagent-usage#readme",
+	"author": {
+		"name": "danieldekay",
+		"url": "https://github.com/danieldekay"
+	}
 }

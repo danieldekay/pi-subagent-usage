@@ -1,3 +1,14 @@
+## [0.0.2]
+
+### Added
+
+- LICENSE (MIT), repository, bugs and homepage in the npm metadata, keywords for the registry.
+
+### Changed
+
+- README rewritten: badges, a screenshot of the spawn card, the three surfaces spelled out, install and limits.
+- Screenshot in the repository (`docs/usage.png`), shown on npm.
+
 ## [0.0.1]
 
 ### Added
