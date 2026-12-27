@@ -19,10 +19,10 @@ The subagents' summary list above the composer (the popover with one row per sub
 From a terminal:
 
 ```sh
-pi-roam plugin install git:github.com/danieldekay/pi-subagent-usage
+pi-roam plugin install npm:@danieldekay/pi-subagent-usage
 ```
 
-or **Add plugin** on the Plugins page with the same source. Pin a version with `git:github.com/danieldekay/pi-subagent-usage@v0.0.1`.
+or **Add plugin** on the Plugins page with the same source. Pin a version with `npm:@danieldekay/pi-subagent-usage@0.0.1`. Source: [github.com/danieldekay/pi-subagent-usage](https://github.com/danieldekay/pi-subagent-usage).
 
 ## Develop
 

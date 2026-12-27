@@ -1,6 +1,12 @@
 {
-	"name": "dk-subagent-usage",
+	"name": "@danieldekay/pi-subagent-usage",
 	"version": "0.0.1",
+	"description": "Pi Roam plugin: subagent usage — model, tokens in/out and cost on the spawn card, composer footer and session header.",
+	"keywords": [
+		"pi-roam-plugin"
+	],
+	"license": "MIT",
+	"repository": "github:danieldekay/pi-subagent-usage",
 	"type": "module",
 	"exports": {
 		"./contract": "./contract.ts"
@@ -25,5 +31,21 @@
 		"check": "tsc -p . && biome check --error-on-warnings . && pi-roam plugin check .",
 		"test": "node --disable-warning=ExperimentalWarning --import @earendil-works/pi-roam/v1/testing/register --test --test-timeout=120000 \"test/*.test.ts\"",
 		"test:page": "node --disable-warning=ExperimentalWarning --import @earendil-works/pi-roam/v1/testing/page --test --test-timeout=120000 --test-force-exit \"test/*.test.tsx\""
-	}
+	},
+	"publishConfig": {
+		"access": "public"
+	},
+	"files": [
+		"plugin.json",
+		"plugin.ts",
+		"contract.ts",
+		"web.tsx",
+		"spawn-card.tsx",
+		"usage.ts",
+		"figures.ts",
+		"messages.ts",
+		"usage.module.css",
+		"README.md",
+		"CHANGELOG.md"
+	]
 }
